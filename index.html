@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My 2026 | Happy New Year 2027</title>
+<style>
+  :root { --aqua: #85ced1; --deep: #0b4f5c; --pale: #e6f7f7; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Trebuchet MS", sans-serif; background: var(--aqua); color: var(--deep); text-align: center; }
+  header { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; }
+  header h1 { font-size: clamp(2.5rem, 9vw, 6rem); color: #fff; text-shadow: 4px 4px 0 var(--deep); }
+  header a { margin-top: 30px; background: var(--deep); color: #fff; padding: 14px 30px; border-radius: 30px; text-decoration: none; }
+  h2 { font-size: 2rem; margin-bottom: 30px; }
+
+  /* Photobooth */
+  #timeline { padding: 60px 16px; background: var(--pale); }
+  .booth { display: flex; flex-wrap: wrap; justify-content: center; gap: 36px; }
+  .strip { width: 260px; background: #fff; padding: 14px 14px 20px; box-shadow: 0 10px 25px rgba(11,79,92,.3); border-top: 10px solid var(--aqua); transform: rotate(-2deg); transition: transform .3s; }
+  .strip:nth-child(even) { transform: rotate(2deg); }
+  .strip:hover { transform: rotate(0) scale(1.03); }
+  figure { margin-bottom: 14px; }
+  figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--aqua); }
+  figcaption { padding-top: 6px; font-size: .9rem; }
+  .label { font-family: "Comic Sans MS", cursive; font-weight: bold; }
+
+  /* Message */
+  #message { padding: 60px 16px; }
+  .letter { max-width: 700px; margin: auto; background: #fff; border-radius: 16px; padding: 36px 28px; text-align: left; line-height: 1.8; }
+  .letter p { margin-bottom: 16px; }
+
+  /* Fireworks */
+  #finale { position: relative; height: 100vh; background: #031a22; }
+  canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+  #finale h2 { position: absolute; top: 40%; width: 100%; color: #fff; font-size: clamp(2rem, 7vw, 4.5rem); text-shadow: 0 0 20px var(--aqua); pointer-events: none; }
+
+  #musicBtn { position: fixed; bottom: 16px; right: 16px; z-index: 10; border: 2px solid #fff; background: var(--deep); color: #fff; padding: 10px 18px; border-radius: 30px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Play - Glue Song by beabadoobee</h1>
+  <a href="#timeline">Our 2026</a>
+</header>
+
+<section id="timeline">
+  <h2>📸 Our 2026 Photobooth</h2>
+  <div class="booth">
+    <div class="strip">
+      <figure>
+        <img src="headlock.jpg" alt="headlock.jpg">
+        <figcaption>hyss headlock</figcaption>
+      </figure>
+      <figure>
+        <img src="cine.jpg" alt="cine.jpg">
+        <figcaption>Our first cine</figcaption>
+      </figure>
+      <figure>
+        <img src="cuddle.jpg" alt="cuddle.jpg">
+        <figcaption>Our cuddle dayz</figcaption>
+      </figure>
+      <figure>
+        <img src="cuddle2.jpg" alt="cuddle2.jpg">
+        <figcaption>Cute</figcaption>
+      </figure>
+      <div class="label">Part 1</div>
+    </div>
+
+    <div class="strip">
+      <figure>
+        <img src="dwdw.jpg" alt="dwdw.jpg">
+        <figcaption>Cote</figcaption>
+      </figure>
+      <figure>
+        <img src="ganda.jpg" alt="ganda.jpg">
+        <figcaption>Super Ganda mo Dito</figcaption>
+      </figure>
+      <figure>
+        <img src="gpit3.jpg" alt="gpit3.jpg">
+        <figcaption>Pinanood moko magupitan</figcaption>
+      </figure>
+      <figure>
+        <img src="gupit 2.jpg" alt="gupit 2.jpg">
+        <figcaption>Niggaa</figcaption>
+      </figure>
+      <div class="label"> Part 2 </div>
+    </div>
+
+    <div class="strip">
+      <figure>
+        <img src="gupit.jpg" alt="gupit.jpg">
+        <figcaption>Cote</figcaption>
+      </figure>
+      <figure>
+        <img src="hands.jpg" alt="hands.jpg">
+        <figcaption>Wowowow holding hands</figcaption>
+      </figure>
+      <figure>
+        <img src="heade.jpg" alt="heade.jpg">
+        <figcaption>hyss mahilig ka tlga sa headlock</figcaption>
+      </figure>
+      <figure>
+        <img src="last.jpg" alt="last.jpg">
+        <figcaption>Cote</figcaption>
+      </figure>
+      <div class="label"> Part 3 </div>
+    </div>
+
+    <div class="strip">
+      <figure>
+        <img src="mcd.jpg" alt="mcd.jpg">
+        <figcaption>2nd Meetup</figcaption>
+      </figure>
+      <figure>
+        <img src="mcdo.jpg" alt="mcdo.jpg">
+        <figcaption>Shet miss those times</figcaption>
+      </figure>
+      <figure>
+        <img src="pakillaa.jpg" alt="pakillaa.jpg">
+        <figcaption>Unang pakilala</figcaption>
+      </figure>
+      <figure>
+        <img src="photobo.jpg" alt="photobo.jpg">
+        <figcaption>Our first photobooth</figcaption>
+      </figure>
+      <div class="label"> Part 4 </div>
+    </div>
+
+    <div class="strip">
+      <figure>
+        <img src="potato.jpg" alt="potato.jpg">
+        <figcaption>Cyc</figcaption>
+      </figure>
+      <figure>
+        <img src="spd.jpg" alt="spd.jpg">
+        <figcaption>Mcdo</figcaption>
+      </figure>
+      <figure>
+        <img src="spd2.jpg" alt="spd2.jpg">
+        <figcaption>Mcdo</figcaption>
+      </figure>
+      <figure>
+        <img src="svc.jpg" alt="svc.jpg">
+        <figcaption>Vc</figcaption>
+      </figure>
+      <div class="label">Part 5</div>
+    </div>
+
+    <div class="strip">
+      <figure>
+        <img src="tom.jpg" alt="tom.jpg">
+        <figcaption>Toms World</figcaption>
+      </figure>
+      <figure>
+        <img src="tom2.jpg" alt="tom2.jpg">
+        <figcaption>Naglaro and bata</figcaption>
+      </figure>
+      <figure>
+        <img src="tomphoto.jpg" alt="tomphoto.jpg">
+        <figcaption>Cute photo</figcaption>
+      </figure>
+      <div class="label">Part 6</div>
+    </div>
+  </div>
+</section>
+
+<section id="message">
+  <h2>💌 A Message for You</h2>
+  <div class="letter">
+    <!-- TYPE YOUR LONG MESSAGE HERE. One <p> per paragraph -->
+    <p>Dear Darleng,</p>
+    <p>Happy New Year Darleng🎉🎉🎉🥳🥳, I hope na this year you will be having a great year. I know these past few days andami nangyari satin at sa relationship natin and I'm very sorry I became so selfish, because I tried everything to keep our relationship intact hehe because I don't wanna lose you😔😔 pero yk I understand you naman kaya medyo napapaisip narin ako noon 😔😔 tyaka last resort na tlga yung pagpunta ko sa cabs and luckily you changed your mind when you saw me hehe, I love you so much and tell me please kung nararamdaman mo ulit yon, I'll be at your side palagi hehe and re-assure you everytime and everyday hehe. Happy New Year hehhehehe I love you so muchh mwamwa chup chups love lots from my right and left atrium and left and right scrotum🥺🥺. ps (tagal konarin pala nag lsm)🤣.</p>
+    <p>Love,<br>Nigga mong Baby</p>
+  </div>
+</section>
+
+<section id="finale">
+  <canvas id="sky"></canvas>
+  <h2>Watch these fireworks while listening!</h2>
+</section>
+
+<button id="musicBtn">🔇 Play music</button>
+<!-- The song must be in the same folder as this file -->
+<audio id="song" src="beabadoobee - Glue Song (Official Music Video).mp3" loop autoplay></audio>
+
+<script>
+/* ===== MUSIC ===== */
+const song = document.getElementById("song");
+const btn = document.getElementById("musicBtn");
+let audioCtx, timer, playing = false, useTune = false;
+
+// Backup tune (Auld Lang Syne) if the song file is missing
+const C=261.6, D=293.7, E=329.6, F=349.2, G=392, A=440, hi=523.3;
+const tune = [[C,1],[F,1.5],[F,.5],[F,1],[A,1],[G,1.5],[F,.5],[G,1],[A,1],
+              [F,1.5],[F,.5],[A,1],[hi,1],[D*2,3]];
+
+function playTune() {
+  let t = audioCtx.currentTime + 0.1;
+  tune.forEach(([freq, beats]) => {
+    const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+    osc.type = "triangle";
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.15, t);
+    gain.gain.exponentialRampToValueAtTime(0.001, t + beats * 0.5);
+    osc.connect(gain).connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + beats * 0.5);
+    t += beats * 0.5;
+  });
+  timer = setTimeout(playTune, (t - audioCtx.currentTime) * 1000 + 600);
+}
+
+function setPlaying(on) {
+  playing = on;
+  btn.textContent = on ? "🔊 Pause music" : "🔇 Play music";
+}
+
+async function startMusic() {
+  if (playing) return;
+  if (!useTune) {
+    try { await song.play(); setPlaying(true); return; }
+    catch (e) {
+      if (e.name === "NotAllowedError") return; // blocked: wait for a tap
+      useTune = true;                           // song file not found
+    }
+  }
+  audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+  audioCtx.resume();
+  if (audioCtx.state !== "running") await new Promise(r => setTimeout(r, 200));
+  if (audioCtx.state === "running" && !playing) { setPlaying(true); playTune(); }
+}
+
+function stopMusic() {
+  song.pause();
+  clearTimeout(timer);
+  if (audioCtx) { audioCtx.close(); audioCtx = null; }
+  setPlaying(false);
+}
+
+song.addEventListener("play", () => setPlaying(true));
+btn.addEventListener("click", e => { e.stopPropagation(); playing ? stopMusic() : startMusic(); });
+startMusic(); // try on open
+["click", "touchend", "keydown"].forEach(type =>
+  document.addEventListener(type, function first(e) {
+    if (e.target !== btn) startMusic();
+    document.removeEventListener(type, first);
+  }));
+
+/* ===== LIVE FIREWORKS ===== */
+const canvas = document.getElementById("sky");
+const ctx = canvas.getContext("2d");
+const colors = ["#85ced1", "#ffffff", "#ffd166", "#ff6b9d", "#b794f6"];
+let sparks = [];
+
+function resize() { canvas.width = canvas.clientWidth; canvas.height = canvas.clientHeight; }
+window.addEventListener("resize", resize);
+resize();
+
+function explode(x, y) {
+  const color = colors[Math.floor(Math.random() * colors.length)];
+  for (let i = 0; i < 80; i++) {
+    const angle = Math.random() * Math.PI * 2, speed = Math.random() * 5 + 1;
+    sparks.push({ x, y, color, life: 1, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed });
+  }
+}
+
+canvas.addEventListener("click", e => explode(e.offsetX, e.offsetY));
+setInterval(() => {
+  if (!document.hidden) explode(Math.random() * canvas.width, Math.random() * canvas.height * 0.6);
+}, 700);
+
+function animate() {
+  ctx.fillStyle = "rgba(3, 26, 34, 0.2)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  sparks.forEach(s => {
+    s.x += s.vx; s.y += s.vy; s.vy += 0.04; s.life -= 0.012;
+    ctx.globalAlpha = Math.max(s.life, 0);
+    ctx.fillStyle = s.color;
+    ctx.fillRect(s.x, s.y, 3, 3);
+  });
+  ctx.globalAlpha = 1;
+  sparks = sparks.filter(s => s.life > 0);
+  requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
